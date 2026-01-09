@@ -1,38 +1,27 @@
-# sv
+# Orbital Canvas
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+Orbital Canvas is an interactive orbital mechanics and space mission simulation web application built with Svelte, Three.js, and ephemeris data from VSOP87
 
-## Creating a project
+<https://orbitalcanvas.web.app>
 
-If you're seeing this, you've probably already done this step. Congrats!
+## Features
 
-```sh
-# create a new project in the current directory
-npx sv create
+- Real-time 3d visualization of the Solar System at adjustable timestamps.
+- Planetary positions computed from VSOP ephemerides.
+- Time controlled simulation with adjustable speed.
+- Trajectory and Orbit rende    ring.
+- Interactive camera controls.
+- Retro Apollo CRT style 📺
 
-# create a new project in my-app
-npx sv create my-app
-```
+## Disclaimer
 
-## Developing
+This project is intended for educational and visualization purposes. While physicaly grounded by high precision ephemerides, the simulator does not (yet) account for:
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+- Relativisitic effects.
+- Non-spherical gravity fields.
+- Atmospheric drag.
+- Thrust modeling.
 
-```sh
-npm run dev
+## License
 
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
-
-## Building
-
-To create a production version of your app:
-
-```sh
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+MIT License
